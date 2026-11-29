@@ -35,6 +35,14 @@ screenshot = "projects/screenshots/inktyset.webp"
 tags = ["Linux", "Windows", "macOS"]
 
 [[extra.projects]]
+name = "llamatop"
+description = "Runs your GGUF models with llama.cpp, shows whether they fit your graphics card, and hands them to pi and opencode at one local address. Windows and macOS untested."
+url = "https://sigmasd.github.io/llamatop/"
+icon = "projects/llamatop.svg"
+screenshot = "projects/screenshots/llamatop.webp"
+tags = ["Linux", "Windows", "macOS"]
+
+[[extra.projects]]
 name = "Bandito"
 description = "Shows how much each app downloads and uploads, and limits any of them."
 url = "https://sigmasd.github.io/bandito-gtk/"
