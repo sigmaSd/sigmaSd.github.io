@@ -6,7 +6,8 @@
 # a project's name at the root: not content/tandem/, static/tandem/ or a page with path = "tandem".
 #
 # New project: add it below, with its icon in static/projects/ and an 880x550 screenshot
-# (sample data) in static/projects/screenshots/. Its tags are the systems it runs on.
+# (sample data) in static/projects/screenshots/. Its tags are the systems it runs on; a library's start with
+# "Library", then what it runs on.
 title = "Projects"
 template = "projects.html"
 
@@ -49,6 +50,14 @@ url = "https://sigmasd.github.io/bandito-gtk/"
 icon = "projects/bandito.svg"
 screenshot = "projects/screenshots/bandito.webp"
 tags = ["Linux"]
+
+[[extra.projects]]
+name = "acp-chat"
+description = "Claude, Codex or opencode inside your web app: a chat panel and its server, limited to your app's tools."
+url = "https://sigmasd.github.io/acp-chat/"
+icon = "projects/acp-chat.svg"
+screenshot = "projects/screenshots/acp-chat.webp"
+tags = ["Library", "Node.js"]
 
 [[extra.projects]]
 name = "IRust"
