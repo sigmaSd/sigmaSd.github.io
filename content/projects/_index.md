@@ -36,6 +36,14 @@ screenshot = "projects/screenshots/inktyset.webp"
 tags = ["Linux", "Windows", "macOS"]
 
 [[extra.projects]]
+name = "Hifz"
+description = "A Quran reader for memorizing, in the riwaya of Qalun, with a companion that explains and tests you: your own Claude, Codex or opencode. Windows and macOS untested."
+url = "https://github.com/sigmaSd/hifz"
+icon = "projects/hifz.svg"
+screenshot = "projects/screenshots/hifz.webp"
+tags = ["Linux", "Windows", "macOS"]
+
+[[extra.projects]]
 name = "llamatop"
 description = "Runs your GGUF models with llama.cpp, shows whether they fit your graphics card, and hands them to pi and opencode at one local address. Windows and macOS untested."
 url = "https://sigmasd.github.io/llamatop/"
