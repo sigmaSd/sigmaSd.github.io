@@ -53,7 +53,7 @@ tags = ["Linux"]
 
 [[extra.projects]]
 name = "acp-chat"
-description = "Claude, Codex or opencode inside your web app: a chat panel and its server, limited to your app's tools."
+description = "An AI chat for your web app, in one HTML tag, with Claude Code, Codex or opencode behind it."
 url = "https://sigmasd.github.io/acp-chat/"
 icon = "projects/acp-chat.svg"
 screenshot = "projects/screenshots/acp-chat.webp"
