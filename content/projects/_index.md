@@ -44,6 +44,14 @@ screenshot = "projects/screenshots/llamatop.webp"
 tags = ["Linux", "Windows", "macOS"]
 
 [[extra.projects]]
+name = "digest"
+description = "A daily digest of Hacker News and r/LocalLLaMA, written by your own AI agent from an archive on your computer, with a chat about any day."
+url = "https://github.com/sigmaSd/digest"
+icon = "projects/digest.svg"
+screenshot = "projects/screenshots/digest.webp"
+tags = ["Linux"]
+
+[[extra.projects]]
 name = "Bandito"
 description = "Shows how much each app downloads and uploads, and limits any of them."
 url = "https://sigmasd.github.io/bandito-gtk/"
