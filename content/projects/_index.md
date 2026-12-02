@@ -53,11 +53,11 @@ tags = ["Linux", "Windows", "macOS"]
 
 [[extra.projects]]
 name = "digest"
-description = "A daily digest of Hacker News and r/LocalLLaMA, written by your own AI agent from an archive on your computer, with a chat about any day."
+description = "A daily digest of Hacker News and r/LocalLLaMA, written by your own AI agent from an archive on your computer, with a chat about any day. Windows and macOS untested."
 url = "https://github.com/sigmaSd/digest"
 icon = "projects/digest.svg"
 screenshot = "projects/screenshots/digest.webp"
-tags = ["Linux"]
+tags = ["Linux", "Windows", "macOS"]
 
 [[extra.projects]]
 name = "Bandito"
