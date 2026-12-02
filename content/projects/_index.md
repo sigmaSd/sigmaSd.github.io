@@ -60,6 +60,14 @@ screenshot = "projects/screenshots/digest.webp"
 tags = ["Linux", "Windows", "macOS"]
 
 [[extra.projects]]
+name = "Workflow"
+description = "Watches your project's pipeline of scripts and drives it: where every item stands, what failed and why, run, retry or redo, and on a schedule. Windows and macOS untested."
+url = "https://github.com/sigmaSd/workflow"
+icon = "projects/workflow.svg"
+screenshot = "projects/screenshots/workflow.webp"
+tags = ["Linux", "Windows", "macOS"]
+
+[[extra.projects]]
 name = "Bandito"
 description = "Shows how much each app downloads and uploads, and limits any of them."
 url = "https://sigmasd.github.io/bandito-gtk/"
