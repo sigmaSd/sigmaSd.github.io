@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- digest's icon: a day's page (the digest) on the accent colour of its pages, three lines of highlights
+       and a card, with a small sun for "every morning" -->
+  <rect x="32" y="32" width="448" height="448" rx="104" fill="#b4441b"/>
+  <rect x="132" y="104" width="248" height="312" rx="28" fill="#fbfaf7"/>
+  <rect x="168" y="150" width="128" height="18" rx="9" fill="#b4441b"/>
+  <rect x="168" y="192" width="176" height="12" rx="6" fill="#6f6b63"/>
+  <rect x="168" y="220" width="152" height="12" rx="6" fill="#6f6b63"/>
+  <rect x="168" y="248" width="164" height="12" rx="6" fill="#6f6b63"/>
+  <rect x="168" y="292" width="176" height="88" rx="14" fill="#f5e4da"/>
+  <rect x="186" y="314" width="96" height="12" rx="6" fill="#b4441b"/>
+  <rect x="186" y="340" width="132" height="10" rx="5" fill="#6f6b63"/>
+  <circle cx="362" cy="118" r="34" fill="#f2b8a0" stroke="#b4441b" stroke-width="10"/>
+</svg>
