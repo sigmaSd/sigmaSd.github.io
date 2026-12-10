@@ -28,6 +28,14 @@ screenshot = "projects/screenshots/folder-camera.webp"
 tags = ["Android"]
 
 [[extra.projects]]
+name = "Llama Chat"
+description = "An Android app for your own AI models: it searches the web, drives a browser, uses the phone's tools, and writes pages it opens on your screen."
+url = "https://sigmasd.github.io/llama-chat/"
+icon = "projects/llama-chat.png"
+screenshot = "projects/screenshots/llama-chat.webp"
+tags = ["Android"]
+
+[[extra.projects]]
 name = "Inktyset"
 description = "Turns handwritten pages, math first, into a typeset LaTeX or Typst document, on your own computer."
 url = "https://sigmasd.github.io/inktyset/"
